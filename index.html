@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Women's Day</title>
+<style>
+body{
+font-family: Arial, sans-serif;
+text-align:center;
+background: linear-gradient(135deg,#ff9ad5,#a18cd1);
+color:white;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+p{
+font-size:20px;
+max-width:500px;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:white;
+color:#a18cd1;
+cursor:pointer;
+margin-top:20px;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+#message{
+margin-top:20px;
+font-size:22px;
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Women's Day 🌸</h1>
+
+<p>Celebrating the strength, courage, and brilliance of every woman who makes the world better.</p>
+
+<button onclick="showMessage()">Click to Celebrate</button>
+
+<div id="message">
+✨ I know today celebrates women everywhere, but I just wanted to say something to you. Being far from family, handling everything on your own, and still staying strong through difficult days is not easy. Not everyone has that kind of strength.
+
+The way you kept moving forward shows how strong you truly are. It’s something to be really proud of, and honestly I admire that about you.
+
+Just wanted you to know that I’m really proud of you. Happy Women’s Day.✨
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+</script>
+
+</body>
+</html>
